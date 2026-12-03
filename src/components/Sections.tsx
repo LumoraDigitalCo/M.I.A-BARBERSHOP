@@ -81,7 +81,7 @@ export function Hero() {
       <img
         src={heroImg}
         alt="Inside M.I.A Barbershop in Hialeah: checkerboard tile, chrome barber chairs and mirrors in morning light"
-        className="absolute inset-0 h-full w-full object-cover object-[72%_center]"
+        className="absolute inset-x-0 -top-[4.75%] h-[104.75%] w-full object-cover object-[72%_bottom]"
       />
       <div
         className="absolute inset-0 bg-gradient-to-r from-bone via-bone/92 to-bone/40"
@@ -202,7 +202,7 @@ export function Menu() {
             </h2>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-bone/70">
               Fades, tapers, kids' cuts and hot-towel shaves. Clean tools, no
-              attitude — pull up a chair. <img src={kidPortfolioImg} alt="Kid's hard-part haircut" className="mt-5 block aspect-[4/3] w-full object-cover" />
+              attitude — pull up a chair.  
             </p>
             <img
               src={toolsImg}
@@ -239,7 +239,7 @@ export function Menu() {
         </div>
 
         <p className="mt-10 border-t border-bone/15 pt-5 font-mono text-[11px] uppercase tracking-[0.2em] text-gold">
-          Ask at the counter for current pricing · Walk-ins welcome         </p>         <div className="mt-14 border-t border-bone/15 pt-8" data-reveal>           <h2 className="font-display text-3xl font-black text-gold">Meet the barbers</h2>           <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">             {["Angel", "Esco", "Noel Lazo", "Dairon", "Miles"].map((name) => (               <li key={name} className="border border-bone/20">                 <a href="https://booksy.com/en-us/569965_angel-barber-mia-barbershop_barber-shop_15886_hialeah" target="_blank" rel="noopener noreferrer" className="block px-4 py-4 font-mono text-sm uppercase tracking-wider hover:bg-pole">{name} ↗</a>               </li>             ))}           </ul>         </div></div>
+          Ask at the counter for current pricing · Walk-ins welcome         </p>         <div className="mt-14 grid gap-5 sm:grid-cols-2" aria-label="Recent haircut photos"><img src={heroImg} alt="Taper fade under hexagon ceiling lights" className="aspect-[455/762] w-full object-cover object-bottom" loading="lazy" /><img src={kidPortfolioImg} alt="Child haircut with a hard part and slicked top" className="aspect-[576/684] w-full object-cover object-bottom" loading="lazy" /></div><div className="mt-14 border-t border-bone/15 pt-8" data-reveal>           <h2 className="font-display text-3xl font-black text-gold">Meet the barbers</h2>           <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">             {["Angel", "Esco", "Noel Lazo", "Dairon", "Miles"].map((name) => (               <li key={name} className="border border-bone/20">                 <a href="https://booksy.com/en-us/569965_angel-barber-mia-barbershop_barber-shop_15886_hialeah" target="_blank" rel="noopener noreferrer" className="block px-4 py-4 font-mono text-sm uppercase tracking-wider hover:bg-pole">{name} ↗</a>               </li>             ))}           </ul>         </div></div>
     </section>
   );
 }
