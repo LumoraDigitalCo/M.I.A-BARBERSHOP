@@ -239,7 +239,7 @@ export function Menu() {
         </div>
 
         <p className="mt-10 border-t border-bone/15 pt-5 font-mono text-[11px] uppercase tracking-[0.2em] text-gold">
-          Ask at the counter for current pricing · Walk-ins welcome
+          Ask at the counter for current pricing · Walk-ins welcome         </p>         <div className="mt-14 border-t border-bone/15 pt-8" data-reveal>           <h2 className="font-display text-3xl font-black text-gold">Meet the barbers</h2>           <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">             {["Angel", "Esco", "Noel Lazo", "Dairon", "Miles"].map((name) => (               <li key={name} className="border border-bone/20">                 <a href="https://booksy.com/en-us/569965_angel-barber-mia-barbershop_barber-shop_15886_hialeah" target="_blank" rel="noopener noreferrer" className="block px-4 py-4 font-mono text-sm uppercase tracking-wider hover:bg-pole">{name} ↗</a>               </li>             ))}           </ul>         </div>
         </p>
       </div>
     </section>
