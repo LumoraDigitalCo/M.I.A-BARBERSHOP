@@ -163,7 +163,7 @@ export const REVIEWS = [
     when: "2 months ago",
     text: "Great barbershop! Alex is a great owner and makes sure everyone leaves looking fresh. Highly recommend!",
   },
-];
+{ name: "Carlos", meta: "★★★★★", when: "Google", text: "Best barbershop around! Alex and the team always provide great service and clean cuts" }, { name: "Uriak", meta: "★★★★★", when: "Google", text: "I always have an amazing experience at this barbershop. The staff is welcoming, the place is clean, and my barber Alexito pays great attention to detail. The fade always comes out sharp, and he makes sure everything is perfect. Every barber in the shop cuts clean and crisp. Prices are fair and the vibe is great. Highly recommend this spot." }, { name: "Ryan", meta: "★★★★★", when: "Google", text: "Amazing atmosphere ask for miles or Alex the best barbers in the dade and broward county" }, { name: "Hansel", meta: "★★★★★", when: "Google", text: "excellent service, manuel very attentive barber." }, { name: "Raymond", meta: "★★★★★", when: "Google", text: "Just left got one of the best fades I've had in a while." }, { name: "Nicholas", meta: "★★★★★", when: "Google", text: "Miles has been cutting my hair for 10 years and always gets it right. Alex, the owner, has done a great job putting together a crew of talented barbers with a welcoming atmosphere. Walk in, and no matter who you get, you're walking out looking sharp." }, ];
 
 export const AMENITIES = ["Accepts walk-ins", "Good for kids", "Restroom"];
 
