@@ -1,4 +1,4 @@
-import heroImg from "../assets/browser-screenshot-414cb5203cefa3c9.jpeg"; import kidPortfolioImg from "../assets/browser-screenshot-add3952219d18e76.jpeg";
+import heroImg from "../assets/browser-screenshot-414cb5203cefa3c9.jpeg"; import realInteriorImg from "../assets/IMG-6308.jpeg"; import kidPortfolioImg from "../assets/browser-screenshot-add3952219d18e76.jpeg";
 import toolsImg from "../assets/tools.jpg";
 import kidsImg from "../assets/kids.jpg";
 import storefrontImg from "../assets/storefront.jpg";
@@ -79,9 +79,9 @@ export function Hero() {
   return (
     <section id="top" className="relative overflow-hidden">
       <img
-        src={heroImg}
+        src={realInteriorImg}
         alt="Inside M.I.A Barbershop in Hialeah: checkerboard tile, chrome barber chairs and mirrors in morning light"
-        className="absolute inset-x-0 -top-[4.75%] h-[104.75%] w-full object-cover object-[72%_bottom]"
+        className="absolute inset-0 h-full w-full object-cover object-center"
       />
       <div
         className="absolute inset-0 bg-gradient-to-r from-bone via-bone/92 to-bone/40"
