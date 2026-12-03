@@ -1,4 +1,4 @@
-import heroImg from "../assets/shop-hero.jpg";
+import heroImg from "../assets/browser-screenshot-414cb5203cefa3c9.jpeg"; import kidPortfolioImg from "../assets/browser-screenshot-add3952219d18e76.jpeg";
 import toolsImg from "../assets/tools.jpg";
 import kidsImg from "../assets/kids.jpg";
 import storefrontImg from "../assets/storefront.jpg";
@@ -202,7 +202,7 @@ export function Menu() {
             </h2>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-bone/70">
               Fades, tapers, kids' cuts and hot-towel shaves. Clean tools, no
-              attitude — pull up a chair.
+              attitude — pull up a chair. <img src={kidPortfolioImg} alt="Kid's hard-part haircut" className="mt-5 block aspect-[4/3] w-full object-cover" />
             </p>
             <img
               src={toolsImg}
